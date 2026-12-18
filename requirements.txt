@@ -1,0 +1,5 @@
+SQLAlchemy>=2.0
+pandas>=2.2
+PyMySQL>=1.1
+cryptography>=42
+# Em produção, para ler do SQL Server: pyodbc>=5

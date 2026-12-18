@@ -1,0 +1,15 @@
+# MySQL 8.4 local para rodar o orquestrador à mão. A demo (demo_cargas.py --mysql) não precisa deste arquivo.
+# A senha vem do ambiente: defina MYSQL_ROOT_PASSWORD antes do "docker compose up".
+services:
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:?defina MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: indicadores
+    command: ["--character-set-server=utf8mb4", "--collation-server=utf8mb4_0900_ai_ci"]
+    ports:
+      - "127.0.0.1:3306:3306"
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "127.0.0.1"]
+      interval: 5s
+      retries: 30

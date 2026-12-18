@@ -1,0 +1,51 @@
+{
+  "_fonte": "Tabela de lote da versão em produção, consultada em 17/12/2026 com a mesma consulta de analise/relatorio_lotes.py. Nomes de fontes, servidores e tabelas foram trocados por números.",
+  "periodo": {"inicio": "2026-11-12", "fim": "2026-12-17", "corte": "2026-12-17"},
+  "fontes_cadastradas": {
+    "total": 20,
+    "por_sistema": {"SQL_SERVER": 9, "PLANILHA": 8, "MYSQL": 2, "ARQUIVO": 1},
+    "por_granularidade": {"DIARIA": 8, "MENSAL": 11, "EVENTO": 1}
+  },
+  "novembro_completo": [
+    {"fonte": 1,  "sistema": "SQL_SERVER", "execucoes": 3,   "sucesso": 1,   "falha": 2, "recebidas": 21644,  "aceitas": 21644,  "rejeitadas": 0},
+    {"fonte": 2,  "sistema": "SQL_SERVER", "execucoes": 2,   "sucesso": 2,   "falha": 0, "recebidas": 105693, "aceitas": 105693, "rejeitadas": 0},
+    {"fonte": 3,  "sistema": "SQL_SERVER", "execucoes": 1,   "sucesso": 1,   "falha": 0, "recebidas": 82209,  "aceitas": 82209,  "rejeitadas": 0},
+    {"fonte": 4,  "sistema": "SQL_SERVER", "execucoes": 1,   "sucesso": 1,   "falha": 0, "recebidas": 314331, "aceitas": 314331, "rejeitadas": 0},
+    {"fonte": 5,  "sistema": "SQL_SERVER", "execucoes": 1,   "sucesso": 1,   "falha": 0, "recebidas": 728066, "aceitas": 728033, "rejeitadas": 0},
+    {"fonte": 7,  "sistema": "MYSQL",      "execucoes": 1,   "sucesso": 1,   "falha": 0, "recebidas": 27407,  "aceitas": 27388,  "rejeitadas": 0},
+    {"fonte": 8,  "sistema": "ARQUIVO",    "execucoes": 1,   "sucesso": 1,   "falha": 0, "recebidas": 8456,   "aceitas": 8456,   "rejeitadas": 0},
+    {"fonte": 9,  "sistema": "MYSQL",      "execucoes": 155, "sucesso": 151, "falha": 4, "recebidas": null,   "aceitas": 16904,  "rejeitadas": null},
+    {"fonte": 11, "sistema": "SQL_SERVER", "execucoes": 2,   "sucesso": 2,   "falha": 0, "recebidas": 441832, "aceitas": 441832, "rejeitadas": 0},
+    {"fonte": 13, "sistema": "PLANILHA",   "execucoes": 2,   "sucesso": 2,   "falha": 0, "recebidas": 15410,  "aceitas": 13806,  "rejeitadas": 1602},
+    {"fonte": 14, "sistema": "PLANILHA",   "execucoes": 2,   "sucesso": 2,   "falha": 0, "recebidas": 6802,   "aceitas": 6802,   "rejeitadas": 0},
+    {"fonte": 15, "sistema": "PLANILHA",   "execucoes": 2,   "sucesso": 2,   "falha": 0, "recebidas": 164044, "aceitas": 164044, "rejeitadas": 0},
+    {"fonte": 16, "sistema": "PLANILHA",   "execucoes": 2,   "sucesso": 2,   "falha": 0, "recebidas": 903548, "aceitas": 903548, "rejeitadas": 0},
+    {"fonte": 17, "sistema": "PLANILHA",   "execucoes": 3,   "sucesso": 3,   "falha": 0, "recebidas": 14049,  "aceitas": 13711,  "rejeitadas": 0},
+    {"fonte": 18, "sistema": "PLANILHA",   "execucoes": 3,   "sucesso": 3,   "falha": 0, "recebidas": 3552,   "aceitas": 3552,   "rejeitadas": 0},
+    {"fonte": 19, "sistema": "SQL_SERVER", "execucoes": 1,   "sucesso": 1,   "falha": 0, "recebidas": 1299,   "aceitas": 1299,   "rejeitadas": 0},
+    {"fonte": 21, "sistema": "SQL_SERVER", "execucoes": 1,   "sucesso": 1,   "falha": 0, "recebidas": 414,    "aceitas": 414,    "rejeitadas": 0}
+  ],
+  "dezembro_parcial": {
+    "_nota": "Recorte da imagem enviada; não cobre todas as fontes de dezembro. Usado só nos destaques abaixo.",
+    "linhas": [
+      {"fonte": 1,  "execucoes": 6,   "sucesso": 6,   "falha": 0, "descartado": 0, "recebidas": 133428,  "aceitas": 131400,  "rejeitadas": 0},
+      {"fonte": 5,  "execucoes": 11,  "sucesso": 4,   "falha": 0, "descartado": 7, "recebidas": 3133773, "aceitas": 3132481, "rejeitadas": 0},
+      {"fonte": 7,  "execucoes": 8,   "sucesso": 8,   "falha": 0, "descartado": 0, "recebidas": 3164904, "aceitas": 2981668, "rejeitadas": 183236},
+      {"fonte": 9,  "execucoes": 144, "sucesso": 142, "falha": 2, "descartado": 0, "recebidas": 228565,  "aceitas": 240367,  "rejeitadas": 0},
+      {"fonte": 11, "execucoes": 11,  "sucesso": 11,  "falha": 0, "descartado": 0, "recebidas": 811107,  "aceitas": 811107,  "rejeitadas": 0},
+      {"fonte": 15, "execucoes": 14,  "sucesso": 13,  "falha": 0, "descartado": 1, "recebidas": 716844,  "aceitas": 716844,  "rejeitadas": 0},
+      {"fonte": 18, "execucoes": 2,   "sucesso": 2,   "falha": 0, "descartado": 0, "recebidas": 2244,    "aceitas": 2244,    "rejeitadas": 0}
+    ]
+  },
+  "dias_com_sucesso_por_fonte": {"1": 2, "2": 2, "3": 1, "4": 1, "5": 4, "7": 4, "8": 1, "9": 17, "11": 10, "13": 1, "14": 1, "15": 10, "17": 2, "18": 3, "19": 1, "21": 1},
+  "informado_pelo_responsavel": {
+    "duracao_media_do_ciclo_min": 40,
+    "funcionarios_com_acesso_ao_portal": 15000,
+    "observacoes": [
+      "As cargas rodam sozinhas, com controle de lote e reexecução automática em caso de erro.",
+      "A fonte 9 é um recálculo que roda várias vezes ao dia e reprocessa linhas já gravadas; por isso aceitas pode passar de recebidas.",
+      "As tabelas alimentam vários projetos além do painel de indicadores do operador.",
+      "Nem todos os funcionários veem todas as ferramentas: o acesso depende do perfil."
+    ]
+  }
+}
