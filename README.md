@@ -7,9 +7,9 @@
 |---|---|
 | **Pilar** | Dados |
 | **Stack** | Python, SQLAlchemy, pandas, MySQL 8.4, SQL Server (origem), Docker (demo) |
-| **Meu papel** | [o que foi seu: levantamento, modelagem, desenvolvimento, implantação, sustentação] |
-| **Período** | [mês/ano – mês/ano] |
-| **Status** | [em produção / encerrado / em andamento] |
+| **Meu papel** | Desenvolvimento e manutenção de ponta a ponta |
+| **Período** | 11/2026 - 12/2026 (em andamento) |
+| **Status** | Em Produção |
 
 ## Contexto
 A equipe Frentes Digitais, ligada à diretoria de TI, desenvolve as ferramentas do portal corporativo, onde
